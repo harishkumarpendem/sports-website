@@ -1,0 +1,94 @@
+.league-table {
+  margin-bottom: 20px;
+}
+
+.league-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  padding: 0 4px;
+}
+
+.league-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.league-flag {
+  font-size: 14px;
+}
+
+.league-name {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.league-country {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.league-chevron {
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.standings-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 11px;
+}
+
+.standings-table thead th {
+  color: var(--text-muted);
+  font-weight: 500;
+  text-align: center;
+  padding: 6px 4px;
+  font-size: 10px;
+  text-transform: uppercase;
+}
+
+.standings-table thead th:first-child {
+  text-align: left;
+  padding-left: 8px;
+}
+
+.standings-table tbody tr {
+  border-bottom: 1px solid rgba(36, 52, 66, 0.5);
+  transition: background 0.15s;
+}
+
+.standings-table tbody tr:hover {
+  background: var(--bg-card);
+}
+
+.standings-table tbody td {
+  padding: 8px 4px;
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 11px;
+}
+
+.team-cell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-align: left !important;
+  padding-left: 8px !important;
+  font-weight: 500;
+  color: var(--text-primary) !important;
+}
+
+.team-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.pts-cell {
+  font-weight: 600;
+  color: var(--text-primary) !important;
+}

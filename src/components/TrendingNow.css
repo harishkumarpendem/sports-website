@@ -1,0 +1,64 @@
+.trending-section {
+  margin-top: 8px;
+}
+
+.trending-card {
+  background: var(--bg-card);
+  border-radius: 12px;
+  padding: 16px;
+  border: 1px solid var(--border-color);
+}
+
+.trending-match {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.trending-team img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+}
+
+.trending-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.trending-league {
+  font-size: 9px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.trending-score {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.trending-colon {
+  color: var(--text-muted);
+}
+
+.trending-names {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 10px;
+  color: var(--text-secondary);
+}
+
+.trending-live-dot {
+  width: 6px;
+  height: 6px;
+  background: var(--accent-red);
+  border-radius: 50%;
+  animation: pulse 1.5s infinite;
+}
